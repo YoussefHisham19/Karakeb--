@@ -1,0 +1,138 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decor and more</title>
+  <link rel="stylesheet" href="style.css">
+<link href="style.css" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Handlee&family=Italianno&display=swap');
+</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Handlee&family=Italianno&family=Story+Script&display=swap');
+</style>
+</head>
+<body>
+  <div></div>
+  <h1>Decor and more</h1>
+  <div id="filterBtns">
+<button class="btn active" data-filter="All">
+All
+</button>
+<button class="btn" data-filter="Wedding">
+Wedding
+</button>
+<button class="btn" data-filter="Engagment">
+Engagment
+</button>
+<button class="btn" data-filter="Gift">
+Gift
+</button>
+  </div>
+<section id="products"><div id="wedding1" data-category="Wedding">
+<img src="Wedding101.webp" class="img1" alt="" loading="lazy">
+<img src="Wedding102.webp" class="img2" alt="" loading="lazy">
+<p>
+-description:<br/>
+-price:
+</p>
+</div>
+<div id="wedding1" data-category="Wedding">
+  <img src="Wedding103.webp" class="img1" alt="" loading="lazy">
+  <img src="Wedding104.webp" class="img2" alt="" loading="lazy">
+  <p>
+    -description:<br />
+    -price:
+  </p>
+</div>
+<div id="Engagment"  data-category="Engagment">
+  <img src="Engagment101.webp" class="img1" alt="" loading="lazy">
+  <img src="Engagment102.webp" class="img2" alt="" loading="lazy">
+  <p>
+    -description:<br />
+    -price:
+  </p>
+</div>
+<div id="Engagment" data-category="Engagment">
+  <img src="Gift01.webp" class="img3" alt="" loading="lazy">
+  <p>
+    -description:<br />
+    -price:
+  </p>
+</div>
+  </section>
+  <script>
+const filterBtns = document.querySelectorAll('#filterBtns .btn'); // تأكد أن id صح
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    e.currentTarget.classList.add('active'); // ده هو الزر المضغوط
+  });
+});
+  </script>
+    <script src="main.js"></script>
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decor and more</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Handlee&family=Italianno&display=swap');
+</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Handlee&family=Italianno&family=Story+Script&display=swap');
+</style>
+  <style>
+    .hidden {
+      display: none;
+    }
+    .btn.active {
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Karakeb-كراكيب</h1>
+  
+  <div id="filterBtns">
+    <button class="btn active" data-filter="All">All</button>
+    <button class="btn" data-filter="Wedding">Wedding</button>
+    <button class="btn" data-filter="Engagement">Engagement</button>
+    <button class="btn" data-filter="Gift">Gift</button>
+  </div>
+
+  <section id="products">
+    <div class="product" data-category="Wedding">
+      <img src="Wedding101.webp" class="img1" alt="">
+      <img src="Wedding102.webp" class="img2" alt="">
+      <p>-description:<br>-price:</p>
+    </div>
+
+    <div class="product" data-category="Wedding">
+      <img src="Wedding103.webp" class="img1" alt="">
+      <img src="Wedding104.webp" class="img2" alt="">
+      <p>-description:<br>-price:</p>
+    </div>
+
+    <div class="product" data-category="Engagement">
+      <img src="Engagment101.webp" class="img1" alt="">
+      <img src="Engagment102.webp" class="img2" alt="">
+      <p>-description:<br>-price:</p>
+    </div>
+
+    <div class="product" data-category="Gift">
+      <img src="Gift01.webp" class="img3" alt="">
+      <p>-description:<br>-price:</p>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
